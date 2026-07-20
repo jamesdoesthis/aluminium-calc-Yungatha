@@ -214,7 +214,7 @@
 
     /* CUT DIAGRAMS — this is what the workshop actually needs, so pack as
        many sheet diagrams onto each landscape page as will stay legible. */
-    .cut-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(480px,1fr))!important;gap:8px!important;}
+    .cut-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr))!important;gap:8px!important;}
     .cut-card{page-break-inside:avoid;break-inside:avoid;border-radius:0;margin:0;}
     .cc-head{padding:3px 6px;font-size:10px;flex-wrap:wrap;line-height:1.3;}
     .cc-body{padding:3px;}
@@ -1120,7 +1120,7 @@ function buildSummaryToCut(byRoot){
     const groups = [];
     const groupIndex = {};
     root.cuts.forEach(r=>{
-      const label = r.atom.part ? `${r.atom.label} - ${r.atom.part}` : r.atom.label;
+      const label = r.atom.label;
       const dims = `${r.orient.w}x${r.orient.h}`;
       const key = label + '||' + dims;
       if(groupIndex[key]===undefined){
